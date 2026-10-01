@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #111827;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: white;
+        }
+
+        .hero img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #111827;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        section {
+            padding: 70px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            color: #1e3a8a;
+        }
+
+        
+        .about {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .service-card h3 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        
+        .skills {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .skill {
+            margin-bottom: 20px;
+        }
+
+        .skill-name {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .skill-bar {
+            background: #ddd;
+            height: 12px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: #2563eb;
+            border-radius: 10px;
+        }
+
+        
+        .contact {
+            background: #111827;
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title {
+            color: #38bdf8;
+        }
+
+        .contact-info {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+    
+        footer {
+            background: #030712;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        
+        @media (max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav ul {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            section {
+                padding: 50px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>My Portfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+
+    <section class="hero" id="home">
+
+        <div>
+
+        
+            <img src="reuben.png" alt="My Photo">
+
+            <h1>Hello, I'm Reuben</h1>
+
+            <p>Computer Science Student | Web Developer | Digital Creator</p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+
+            <p>
+                I am a passionate Computer Science student and aspiring
+                software developer interested in web development, programming
+                and digital technology. I enjoy creating useful digital
+                solutions and continuously improving my technical skills.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="services">
+
+        <h2 class="section-title">My Services</h2>
+
+        <div class="services">
+
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>
+                    I create simple, responsive and modern websites
+                    for individuals and businesses.
+                </p>
+            </div>
+
+
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Graphic Design</h3>
+                <p>
+                    I create posters, social media graphics and
+                    other digital designs.
+                </p>
+            </div>
+
+
+            <div class="service-card">
+                <div class="service-icon">🐍</div>
+                <h3>Programming</h3>
+                <p>
+                    I work with programming technologies such as
+                    Python and Java.
+                </p>
+            </div>
+
+
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Digital Services</h3>
+                <p>
+                    I provide digital and computer-related services
+                    to individuals and businesses.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">
+                <div class="skill-name">HTML</div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 90%;"></div>
+                </div>
+            </div>
+
+
+            <div class="skill">
+                <div class="skill-name">CSS</div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%;"></div>
+                </div>
+            </div>
+
+
+            <div class="skill">
+                <div class="skill-name">Python</div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 70%;"></div>
+                </div>
+            </div>
+
+
+            <div class="skill">
+                <div class="skill-name">Java</div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 65%;"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="contact-info">
+            📧 Email:
+            <a href="reubenpatrick72@gmail.com">
+                reubenpatrick72@gmail.com
+            </a>
+        </p>
+
+        <p class="contact-info">
+            📞 Phone:
+            <a href="tel:+254745184166">
+                +254 745 184 166
+            </a>
+        </p>
+
+        <p class="contact-info">
+            📍 Location: Kenya
+        </p>
+
+        <p class="contact-info">
+            📸 LinkedIn:
+            <a href="https://www.linkedin.com/in/reuben-patrick-a544a6390" target="_blank">
+                @reubenpatrick
+            </a>
+        </p>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 Reuben. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
